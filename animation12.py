@@ -1,5 +1,6 @@
 from turtle import  * 
 from colorsys import * 
+from trace import *
 
 bgcolor("black")
 tracer(20)
